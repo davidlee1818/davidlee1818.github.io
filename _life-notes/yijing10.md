@@ -1,7 +1,7 @@
 ---
 title: "易经摘记" 
 excerpt: "周易第十卦：履卦 天泽履 乾上兑下"
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-01
 header:
   overlay_color: "#4da6ff"
   teaser: assets/images/life-notes/yijingzhushi.jpeg
