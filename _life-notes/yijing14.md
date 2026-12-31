@@ -16,7 +16,7 @@ toc_icon: "cog"
 
 周易第十四卦：大有卦 火天大有 离上乾下
 
-![image-left]({{ site.url }}{{ site.baseurl }}/assets/images/life-notes/yijingzhushi/dayougua14r.png){: .align-right}
+![image-left]({{ site.url }}{{ site.baseurl }}/assets/images/life-notes/yijingzhushi/dayougua14.png){: .align-right}
 
 
 大有：元亨。 
