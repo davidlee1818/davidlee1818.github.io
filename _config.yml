@@ -330,7 +330,7 @@ defaults:
       author_profile: false
       share: true
       comments: true
-      read_time: true
+      read_time: false
       coll_title: "学习笔记" #_includes/breadcrumbs.html 对于page的breadcrumbs的上级目录 span标签显示的文本
 
   # _life-notes
@@ -342,7 +342,7 @@ defaults:
       author_profile: false
       share: true
       comments: true
-      read_time: true
+      read_time: false
       coll_title: "生活摘记"
 
   # _bigdata-framework
@@ -354,5 +354,5 @@ defaults:
       author_profile: false
       share: true
       comments: true
-      read_time: true
+      read_time: false
       coll_title: "大数据框架"
